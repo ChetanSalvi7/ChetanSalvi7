@@ -85,15 +85,6 @@ I build **systems that users pay for.**
 
 ---
 
-## 🎯 🚀 What I'm Looking For
-
-I’m looking to join a **high-performance AI or SaaS team** where I can:
-
-- Build real products used by customers  
-- Work on scalable systems & architecture  
-- Ship fast using AI-assisted development  
-
----
 
 ## 🤝 💬 Let’s Connect
 
