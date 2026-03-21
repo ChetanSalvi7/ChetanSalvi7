@@ -77,7 +77,7 @@ I build **systems that users pay for.**
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChetanSalvi7&show_icons=true&theme=react&hide_border=true&count_private=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChetanSalvi7&show_icons=true&theme=react&hide_border=true&include_all_commits=true)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ChetanSalvi7&layout=compact&theme=react&hide_border=true)
 
