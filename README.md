@@ -11,7 +11,7 @@ I build **systems that users pay for.**
 
 ## 🧠 🚀 Featured Product
 
-### 🎬 Reelzy AI — AI Video Generation SaaS
+### 🎬 The Video Creator — AI Video Generation SaaS
 
 > A production-ready AI SaaS platform (not a demo)
 
